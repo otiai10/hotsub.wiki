@@ -162,3 +162,31 @@ Then you will get
 [hello.csv 0]	[DESTROY]	Terminating computing instance for this job...
 2018/08/17 04:19:50 [COMMAND]	All of your 1 job(s) are completed 🎉
 ```
+
+# Let's play with hello.csv
+
+Add your name and favorite things to the last line, like this
+
+```csv
+--env NAME, --env FAV
+Hiromu OCHIAI, sushi
+Ritsu TAINAKA, music and drums
+```
+
+then, hit the same command
+
+```sh
+% ./hotsub run \
+  --script ./hello.sh \
+  --tasks ./hello.csv \
+  --aws-region ap-south-1 \
+  --verbose
+
+```
+
+you are supposed to see these 2 lines for 2 data,
+
+```
+[hello.csv 0]	[EXECUTE]	&1> Hello! My name is Hiromu OCHIAI! I love sushi!
+[hello.csv 1]	[EXECUTE]	&1> Hello! My name is Ritsu TAINAKA! I love music and drums!
+```
