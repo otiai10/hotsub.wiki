@@ -61,7 +61,7 @@ aws-cli/1.15.80 Python/2.7.13 Linux/4.14.62-70.117.amzn2.x86_64 botocore/1.10.79
 }
 ```
 
-**// TODO: more restricted permissions
+**// TODO: more restricted permissions**
 
 </details>
 
