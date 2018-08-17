@@ -71,7 +71,7 @@ Configure your shell with this user's credentials.
 ```sh
 % aws configure
 AWS Access Key ID [None]: ****************KQMQ # <- What you got
-AWS Secret Access Key [None]: ****************wwzG <- What you got
+AWS Secret Access Key [None]: ****************wwzG # <- What you got
 Default region name [None]: ap-south-1
 Default output format [None]: json
 % 
